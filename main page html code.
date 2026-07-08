@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header>
+    <img src="WhatsApp Image 2026-05-20 at 8.17.26 PM.jpeg" alt="Profile Photo">
+
+    <h1>Ayaz Sami</h1>
+    <p>B.Tech CS-IT Student</p>
+
+    <nav>
+        <button onclick="showSection('about')">About</button>
+        <button onclick="showSection('education')">Education</button>
+        <button onclick="showSection('skills')">Skills</button>
+        <button onclick="showSection('contact')">Contact</button>
+    </nav>
+</header>
+
+<div class="container">
+
+<section id="about" class="content active">
+    <h2>About Me</h2>
+    <br>
+    <p> 
+Hello! My name is Ayaz Sami, and I am currently pursuing a Bachelor of Technology (B.Tech) in Computer Science and Information Technology (CS-IT) at SOA University, Bhubaneswar. I am a passionate and dedicated student with a strong interest in technology, software development, and continuous learning. I enjoy exploring new programming languages, building websites, solving coding problems, and understanding how different technologies work together to create innovative solutions. I believe that learning is a continuous journey, and I am always eager to improve my technical skills and expand my knowledge by working on projects, participating in online courses, and gaining practical experience through internships.
+<br>
+<br>
+Apart from academics, I am highly motivated to develop both my technical and interpersonal skills. I have a good understanding of programming languages such as Java, Python, C, HTML, CSS, and MySQL, and I am continuously learning modern web development technologies to become a skilled software developer. I enjoy working in teams, sharing ideas, and learning from others, as collaboration helps me grow both personally and professionally. I possess qualities such as adaptability, problem-solving ability, patience, and a positive attitude, which help me overcome challenges and complete tasks efficiently.
+<br>
+<br>
+My goal is to build a successful career in the software industry by contributing to meaningful projects and creating applications that make people's lives easier. I am always excited to learn about emerging technologies such as Artificial Intelligence, Cloud Computing, and Full-Stack Development, and I strive to stay updated with the latest trends in the tech industry. In my free time, I enjoy learning new technologies, exploring software tools, playing video games, and improving my coding skills through practice. I strongly believe that dedication, consistency, and continuous learning are the keys to success, and I am committed to becoming a skilled, responsible, and innovative software engineer who can make a positive impact in the field of technology.
+
+    </p>
+</section>
+
+<section id="education" class="content">
+    <h2>Education</h2>
+    <br>
+
+    <h3>B.Tech (CS-IT)</h3>
+    <p>SOA University, Bhubaneswar</p>
+    <p>Percentage: 8.5 CGPA</p>
+    <br>
+    <h3>12th</h3>
+    <p>DAV PUBLIC SCHOOL</p>
+    <p>Percentage: 87%</p>
+    <br>
+    <h3>10th</h3>
+    <p>DAV PUBLIC SCHOOL</p>
+    <p>Percentage: 92%</p>
+</section>
+<section id="skills" class="content">
+    <h2>Skills</h2>
+<br>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>Python</li>
+        <li>C Programming</li>
+        <li>MySQL</li>
+    </ul>
+</section>
+
+<section id="contact" class="content">
+    <h2>Contact</h2>
+<br>
+    <p>Email : ayaz@example.com</p>
+    <p>Phone : +91 70654120xx</p>
+    <p>Bhubaneswar, Odisha</p>
+</section>
+
+</div>
+
+<footer>
+    © 2026 Ayaz Sami
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
